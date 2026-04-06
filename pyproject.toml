@@ -1,0 +1,12 @@
+[project]
+name = "outmailcore"
+version = "1.0.0"
+description = "Python SDK for 0utmail API"
+authors = [{name="0xs4b"}]
+dependencies = ["requests"]
+readme = "README.md"
+requires-python = ">=3.8"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
